@@ -2,7 +2,8 @@
 
 ### Senior Data Scientist – R&D  
 **QuantumBlack, AI by McKinsey | September 2025 – Present**
-- Conducting research and development of data science assets aimed at accelerating clinical trial optimization, enabling AI-driven trial identification, and building digital twin models for virtual patient simulation.
+- Conducting research and development on Causal Inference methodologies (G-Computation, Doubly Robust) utilising patient level datasets to build pipelines aimed at accelerating clinical trial optimisation.
+- Working on Bayesian Methodologies (Bayesian Meta Analysis and Network Meta Analysis) along with agentic workflows for extraction of similar trials to calculate probabilities of success of a potential clinical trial.
 
 ---
 
